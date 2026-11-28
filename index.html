@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitConnect - browse certified fitness trainers, view schedules and book sessions.">
+  <title>FitConnect | Fitness Trainer Booking</title>
+  <link rel="stylesheet" href="styles/utilities.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">FitConnect <span>💪</span></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#workouts">Workouts</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><button class="btn btn-primary book-btn">Book Session</button></li>
+      </ul>
+      <div class="hamburger" role="button" tabindex="0" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Transform Your Body With Expert Trainers</h1>
+        <p>Get personalized 1-on-1 training sessions</p>
+        <div class="cta-buttons">
+          <button class="btn btn-primary" data-scroll="#trainers">Find Your Trainer</button>
+          <button class="btn btn-secondary" data-scroll="#pricing">View Plans</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trainers section" id="trainers">
+      <h2 class="section-title">Meet Our Certified Trainers</h2>
+      <div class="trainer-grid">
+        <!-- Trainer Card 1 -->
+        <div class="trainer-card reveal" data-trainer="alex">
+          <div class="trainer-img">
+            <img src="images/trainer1.jpg" alt="Trainer Alex">
+            <span class="badge">Online Available</span>
+          </div>
+          <div class="trainer-info">
+            <h3>Alex Johnson</h3>
+            <p class="specialty">Strength Training</p>
+            <div class="rating">★★★★☆ (4.2)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+
+        <!-- Trainer Card 2 -->
+        <div class="trainer-card reveal" data-trainer="priya">
+          <div class="trainer-img">
+            <img src="images/trainer2.jpg" alt="Trainer Priya">
+            <span class="badge">Online Available</span>
+          </div>
+          <div class="trainer-info">
+            <h3>Priya Sharma</h3>
+            <p class="specialty">Yoga &amp; Flexibility</p>
+            <div class="rating">★★★★★ (4.9)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+
+        <!-- Trainer Card 3 -->
+        <div class="trainer-card reveal" data-trainer="marcus">
+          <div class="trainer-img">
+            <img src="images/trainer3.jpg" alt="Trainer Marcus">
+            <span class="badge badge-gym">In-Gym Only</span>
+          </div>
+          <div class="trainer-info">
+            <h3>Marcus Lee</h3>
+            <p class="specialty">HIIT &amp; Cardio</p>
+            <div class="rating">★★★★★ (4.7)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+
+        <!-- Trainer Card 4 -->
+        <div class="trainer-card reveal" data-trainer="sara">
+          <div class="trainer-img">
+            <img src="images/trainer4.jpg" alt="Trainer Sara">
+            <span class="badge">Online Available</span>
+          </div>
+          <div class="trainer-info">
+            <h3>Sara Khan</h3>
+            <p class="specialty">Weight Loss &amp; Nutrition</p>
+            <div class="rating">★★★★☆ (4.5)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+
+        <!-- Trainer Card 5 -->
+        <div class="trainer-card reveal" data-trainer="david">
+          <div class="trainer-img">
+            <img src="images/trainer5.jpg" alt="Trainer David">
+            <span class="badge badge-gym">In-Gym Only</span>
+          </div>
+          <div class="trainer-info">
+            <h3>David Miller</h3>
+            <p class="specialty">CrossFit</p>
+            <div class="rating">★★★★☆ (4.4)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+
+        <!-- Trainer Card 6 -->
+        <div class="trainer-card reveal" data-trainer="neha">
+          <div class="trainer-img">
+            <img src="images/trainer6.jpg" alt="Trainer Neha">
+            <span class="badge">Online Available</span>
+          </div>
+          <div class="trainer-info">
+            <h3>Neha Verma</h3>
+            <p class="specialty">Pilates &amp; Core</p>
+            <div class="rating">★★★★★ (4.8)</div>
+            <button class="btn btn-outline book-btn">View Schedule</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workouts section" id="workouts">
+      <h2 class="section-title">Popular Workout Plans</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beginner">Beginner</button>
+        <button class="filter-btn" data-filter="advanced">Advanced</button>
+      </div>
+      <div class="workout-plans">
+        <!-- Plan cards will be populated via JavaScript -->
+      </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <h2 class="section-title">Simple Pricing</h2>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>Single Session</h3>
+          <p class="price">₹499<small>/session</small></p>
+          <ul><li>1-on-1 session (60 min)</li><li>Any trainer</li><li>Form check</li></ul>
+          <button class="btn btn-outline book-btn">Choose Plan</button>
+        </div>
+        <div class="price-card featured reveal">
+          <h3>Monthly</h3>
+          <p class="price">₹3,999<small>/month</small></p>
+          <ul><li>12 sessions</li><li>Custom workout plan</li><li>Diet guidance</li></ul>
+          <button class="btn btn-primary book-btn">Choose Plan</button>
+        </div>
+        <div class="price-card reveal">
+          <h3>Quarterly</h3>
+          <p class="price">₹10,499<small>/3 months</small></p>
+          <ul><li>36 sessions</li><li>Custom workout plan</li><li>Monthly progress review</li></ul>
+          <button class="btn btn-outline book-btn">Choose Plan</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 FitConnect. Student capstone project with demo data.</p>
+  </footer>
+
+  <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <span class="close-modal" role="button" tabindex="0" aria-label="Close">&times;</span>
+      <h2 id="modal-title">Book Your Session</h2>
+
+      <form id="booking-form" novalidate>
+        <div class="form-group">
+          <label for="trainer-select">Select Trainer</label>
+          <select id="trainer-select"></select>
+          <div class="schedule" id="trainer-schedule"></div>
+        </div>
+        <div class="form-group">
+          <label for="client-name">Your Name</label>
+          <input type="text" id="client-name" autocomplete="name">
+          <small class="error" id="name-error"></small>
+        </div>
+        <div class="form-group">
+          <label for="client-email">Email</label>
+          <input type="email" id="client-email" autocomplete="email">
+          <small class="error" id="email-error"></small>
+        </div>
+        <div class="form-group">
+          <label for="session-date">Select Date</label>
+          <input type="date" id="session-date">
+          <small class="error" id="date-error"></small>
+        </div>
+        <div class="form-group">
+          <label>Available Times</label>
+          <div class="time-slots"></div>
+          <small class="error" id="time-error"></small>
+        </div>
+        <button type="submit" class="btn btn-primary confirm-btn">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
